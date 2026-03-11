@@ -1,0 +1,2 @@
+live proxies will automatically be added here after running the checker
+which then will be used on the main python script

@@ -1,0 +1,1 @@
+paste your own proxies here to use in the checker first then the main client will use proxies from the live proxies file
